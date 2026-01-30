@@ -1,0 +1,8 @@
+﻿  Game.cpp
+  Grid.cpp
+C:\Users\Pppqq\Desktop\Tetris\Tetris\Grid.cpp(85,18): warning C4553: '==': result of expression not used; did you intend '='?
+  Tetris.cpp
+  Generating Code...
+  Tetris.vcxproj -> C:\Users\Pppqq\Desktop\Tetris\x64\Debug\Tetris.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
